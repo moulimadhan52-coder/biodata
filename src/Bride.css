@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.biodata-container {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 0;
+  background: white;
+  font-family: 'Noto Sans Tamil', Arial, sans-serif;
+  border: 2px solid #333;
+}
+
+.header {
+  background: #eabdd2;
+  padding: 0 15px 0 15px;
+  display: flex;
+  height: 15rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header-image {
+  flex: 0 0 180px;
+}
+.header-png{
+  width:58vw;
+  justify-content: center;
+  position: relative;
+  right:20px ;
+  top: 12px;
+}
+
+.photo-placeholder {
+  text-align: center;
+  font-size: 11px;
+}
+
+.photo-box {
+  display: flex;
+  width: 125px;
+  height: auto;
+  margin-top: 25px;
+  background: white;
+  margin: 0 auto 1px;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  z-index: -1;
+}
+.padding{
+  padding-top: 40px;
+}
+.title{
+  position: absolute;
+  text-align: center;
+  width: 650px;
+  margin-left: 4.8rem;
+  letter-spacing: -2px !important;
+  word-spacing: 5px;
+  margin-bottom: 8px;
+  font-family: 'Latha', 'Arial Unicode MS', sans-serif;  
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffd900;
+  text-shadow:
+    -1px -1px 0 #000000,
+     1px -1px 0 #000000,
+    -1px  1px 0 #000000,
+     1px  1px 0 #000000,
+     2px  2px 3px #000000; 
+  letter-spacing: 1px;
+}
+
+.timing {
+  text-align: center;
+  font-size: 9px;
+  width: 230px;
+  height: 50px;
+  border-radius: 5px;
+  background-color: #faf8d2;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  color: #ff0000;
+  font-weight: bold;
+}
+
+.header-content {
+  flex: 1;
+  text-align: center;
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+
+.header-content h1 {
+  
+  font-size: 18px;
+  letter-spacing: -1.5px;
+  word-spacing: 8px;
+  color: #ff0000;
+  font-weight: bolder;
+  -webkit-text-stroke: white 1px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.call {
+  font-size: 18px;
+  letter-spacing: -2px;
+  word-spacing: 8px;
+  color: #ff0000;
+  font-weight: bolder;
+  -webkit-text-stroke: white 1px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+#add{
+  font-size: 12px;
+  color: brown;
+  -webkit-text-stroke: white 0.5px;
+}
+.contact-info {
+  font-size: 14px;
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.contact-info p {
+  font-size: 14px;
+  color: #aa0261;
+  font-weight: 900;
+  -webkit-text-stroke: white 0.5px;
+}
+
+.aa-number {
+  color: #000;
+}
+
+#website {
+  font-size: 18px;
+  font-weight:700;
+  -webkit-text-stroke: #000 1px;
+  margin: 8px 0;
+  color: #ffffff;
+  
+}
+
+.red-text {
+  color: #ff0000;
+  font-size: 20px;
+  padding-top: 6px;
+  background-color: white;
+  width: 250px;
+  letter-spacing: -1px;
+  font-weight: bold;
+  border-radius: 2px;
+}
+.red-text1{
+   color: #c41e3a;
+  font-size: 15px;
+  font-weight: bold; 
+}
+.maroon-text {
+  color: #c41e3a;
+  font-size: 18px;
+  font-weight: bolder;
+}
+
+
+.purple-text {
+  color: #8B008B;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.green-text {
+  color: #2E7D32;
+  
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    margin-left: 21px;
+   color: #183c5e;
+  padding: 20px;
+  background: white;
+}
+.short{
+    font-size: 16px;
+}
+
+.form-row {
+  margin-bottom: 12px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* Horoscope Grid Styles */
+.grids-container {
+  display: flex;
+  justify-content: left;
+  position: relative;
+  bottom: 10px;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.horoscope-grid {
+  position: relative;
+  width: 250px;
+  height: 250px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  border: 5px solid #004080;
+  width: 100%;
+  height: 100%;
+}
+
+.grid-box {
+  border: 2px solid #004080;
+}
+
+.center-space {
+  background-color: white;
+}
+
+.center-label {
+  position: absolute;
+  top: 52%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+  background-color: white;
+  border: 5px solid #004080;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 10px;
+  
+  font-size: 14px;
+}
+
+@media print {
+  .biodata-container {
+    margin: 0;
+    border: none;
+  }
+}
